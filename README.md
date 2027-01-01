@@ -31,6 +31,8 @@ Threat-intelligence teams who enrich observables through one API.
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+For the defensive operating pattern, see [Observable enrichment governance with IntelOwl](docs/observable-enrichment-governance.md).
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
